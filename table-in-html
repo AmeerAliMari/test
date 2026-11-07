@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>table</title>
+</head>
+<body>
+  <table border="1">
+    <tr>
+      <th>NAME</th>
+      <th>CLASS</th>
+      <th>SECTION</th>
+      <th>POSITION</th>
+      </tr>
+    
+    
+    <tr>
+      <td>SAIQA</td>
+      <td>8</td>
+      <td>E</td>
+      <td>3rd</td>
+    </tr>
+    
+    
+    <tr>
+      <td>NAINA</td>
+      <td>8</td>
+      <td>E</td>
+      <td>4th</td>
+    </tr>
+    
+    
+    
+    <tr>
+      <td>MANAHIL</td>
+      <td>8</td>
+      <td>E</td>
+      <td>5th</td>
+    </tr>
+    
+    
+    <tr>
+      <td>NIMRA</td>
+      <td>8</td>
+      <td>E</td>
+      <td>6th</td>
+    </tr>
+    
+    <tr>
+      <td>UROOJ</td>
+      <td>8</td>
+      <td>E</td>
+      <td>7th</td>
+    </tr>
+    
+  </table>
+  
+  <br><br>
+  
+  
+  
+  
+  <br><br>
+  
+  <table border="1">
+    <tr>
+      <td colspan="4"><center>ANNUAL PAPER RECORD</center></td>
+    </tr>
+    
+    <tr>
+      <th>NAME</th>
+      <th colspan="2">POSITIONS</th>
+      <th>joining school</th>
+     </tr>
+    
+    <tr>
+      <td>SAIQA</td>
+      <td>1st</td>
+      <td>2nd</td>
+      <td rowspan="2">3 years</td>
+    </tr>
+    
+    <tr>
+      <td>MANAHIL</td>
+      <td colspan="2">3rd</td>
+     </tr>
+    
+    <tr>
+      <td>UROOJ</td>
+      <td>4th</td>
+      <td>5th</td>
+      <td>6 years</td>
+    </tr>
+    
+    <tr>
+      <td>NIMRA</td>
+      <td>4th</td>
+      <td>6th</td>
+      <td rowspan="2">4 years</td>
+    </tr>
+    
+    <tr>
+      <td>NAINA</td>
+      <td>2nd</td>
+      <td>7th</td>
+    </tr>
+  </table>
+   
+  
+</body>
+
+</html>
