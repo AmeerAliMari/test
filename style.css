@@ -1,0 +1,19 @@
+body{
+background-color: pink;
+}
+
+h1{
+color: purple;
+font-size: 50px;
+}
+
+p{
+text-align: center;
+text-transform: none;
+line-height: 30px;
+font-size: 35px;
+}
+
+h4{
+text-shadow: 8px 9px 10px; color: dark blue;#1b2fff;
+}
